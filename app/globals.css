@@ -1,0 +1,770 @@
+@import "tailwindcss";
+
+@theme {
+  --font-besley: var(--font-besley);
+  --font-brand: var(--font-brand);
+  --font-dm-sans: var(--font-dm-sans);
+  --font-alegreya-sans: var(--font-alegreya-sans);
+  --color-brand-primary: #023B55;
+  --color-brand-primary-hover: #0a3a4d;
+  --shadow-brand-button: 0px 4px 14px -2px rgba(62, 192, 224, 0.25), 0px 10px 20px -5px rgba(62, 192, 224, 0.2), 0px 2px 6px 0px rgba(62, 192, 224, 0.18), 0px 0px 0px 1px rgba(62, 192, 224, 0.25);
+  --color-bg-base: #F9F9FB;
+  --color-divider: #0000001A;
+}
+
+:root {
+  --background: #F9F9FB;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hero Section Styles */
+.hero-container {
+  border-left: 1px dashed var(--color-divider);
+  border-right: 1px dashed var(--color-divider);
+}
+
+/* Content Section Styles */
+.content-section-container {
+  border-left: 1px dashed var(--color-divider);
+  border-right: 1px dashed var(--color-divider);
+}
+
+.figma-card {
+  max-width: 800px;
+  width: 100%;
+  min-height: 600px;
+  border: 8px solid rgba(146, 146, 146, 0.06);
+  border-radius: 16px;
+  padding: 8px;
+  gap: 10px;
+  background: #FFFFFF;
+  box-shadow: 
+    0px 21px 44px -40px rgba(63, 70, 75, 0.32),
+    0px 26px 30px -23px rgba(39, 44, 48, 0.07),
+    0px 14px 40px 0px rgba(39, 44, 48, 0.05),
+    0px 0px 0px 1px rgba(39, 44, 48, 0.10);
+}
+
+/* Divider Styles */
+.dotted-divider {
+  width: 100%;
+  border-top: 1px dashed var(--color-divider);
+}
+
+/* Trust Section Heading */
+.trust-heading {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #3B3B3B;
+}
+
+/* Main Hero Heading */
+.hero-main-heading {
+  font-family: var(--font-besley), serif;
+  font-weight: 600;
+  font-size: 60px;
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+
+/* Hero Subheading */
+.hero-subheading {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+/* Explore Button */
+.btn-explore {
+  width: 180px;
+  height: 44px;
+  gap: 10px;
+  border-radius: 6px;
+  padding: 8px 14px;
+  border-width: 1px;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+/* Book Discovery Call Button */
+.btn-discovery {
+  width: 200px;
+  height: 44px;
+  gap: 10px;
+  border-radius: 6px;
+  padding: 8px 14px;
+  border-width: 1px;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+/* Newsletter Banner Text */
+.newsletter-text {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* Newsletter Close Button */
+.newsletter-close-btn {
+  width: 14px;
+  height: 14px;
+}
+
+/* Navigation Logo Text - Regular */
+.nav-logo-text {
+  font-family: var(--font-alegreya-sans), sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+
+/* Navigation Logo Text - Bold */
+.nav-logo-text-bold {
+  font-family: var(--font-alegreya-sans), sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+
+/* Navigation Links */
+.nav-link {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* Navigation Book Call Button */
+.nav-btn-call {
+  cursor: pointer;
+  width: 200px;
+  height: 44px;
+  gap: 10px;
+  border-radius: 6px;
+  padding: 8px 14px;
+  border-width: 1px;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  box-shadow: var(--shadow-brand-button);
+}
+
+/* Stats Grid Container */
+.stats-grid-container {
+  border-width: 1px 0px 1px 0px;
+  border-style: solid;
+  border-image: linear-gradient(90deg, rgba(228, 231, 236, 0) 0%, rgba(228, 231, 236, 0.8) 10%, #E4E7EC 50%, rgba(228, 231, 236, 0.8) 90%, rgba(228, 231, 236, 0) 100%) 1;
+}
+
+/* Stats Grid Item */
+.stats-grid-item {
+  border-right: 1px solid #E3E7EC;
+}
+
+/* Footer Styles */
+.footer-list-item {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #586A71;
+}
+
+.footer-section-heading {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #232529;
+}
+
+/* Stats Number */
+.stats-number {
+  font-family: var(--font-besley), serif;
+  font-weight: 600;
+  font-size: 60px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #002131;
+}
+
+/* Stats Label */
+.stats-label {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #3B3B3B;
+}
+
+/* Why Choose Card */
+.why-choose-card {
+  width: 824px;
+  max-width: 100%;
+  border-radius: 16px;
+  opacity: 1;
+  box-shadow: 
+    0px 21px 44px -40px rgba(63, 70, 75, 0.32),
+    0px 26px 30px -23px rgba(39, 44, 48, 0.07),
+    0px 14px 40px 0px rgba(39, 44, 48, 0.05),
+    0px 0px 0px 1px rgba(39, 44, 48, 0.10);
+  position: relative;
+  padding-bottom: 120px; /* Reduced to create more overlap */
+}
+
+/* Why Choose Card Image */
+.why-choose-card-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px 16px 0 0;
+}
+
+/* Why Choose Bottom Section */
+.why-choose-bottom {
+  background: #EEEEEE;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border-radius: 0 0 16px 16px;
+}
+
+/* Feature Card */
+.feature-card {
+  width: 217px;
+  max-width: 100%;
+  height: 167px;
+  opacity: 1;
+  gap: 24px;
+}
+
+/* Feature Card Title */
+.feature-card-title {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #232529;
+}
+
+/* Feature Card Description */
+.feature-card-description {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #586A71;
+}
+
+/* Section Heading - Besley Medium */
+.section-heading-besley {
+  font-family: var(--font-besley), serif;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 110%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #002131;
+}
+
+/* Innovator Card */
+.innovator-card {
+  border-width: 0px 1px 0px 1px;
+  border-style: solid;
+  border-image: linear-gradient(180deg, rgba(228, 231, 236, 0) 0%, rgba(228, 231, 236, 0.8) 10%, #E4E7EC 50%, rgba(228, 231, 236, 0.8) 90%, rgba(228, 231, 236, 0) 100%) 1;
+  height: 291px;
+}
+
+/* Innovator Card Title */
+.innovator-card-title {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #002131;
+}
+
+/* Innovator Card Description */
+.innovator-card-description {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #586A71;
+}
+
+/* Innovator Card Link */
+.innovator-card-link {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #586A71;
+}
+
+/* Innovator Grid Container */
+.innovator-grid-container {
+  border-width: 1px 0px 1px 0px;
+  border-style: solid;
+  border-image: linear-gradient(90deg, rgba(228, 231, 236, 0) 0%, rgba(228, 231, 236, 0.8) 10%, #E4E7EC 50%, rgba(228, 231, 236, 0.8) 90%, rgba(228, 231, 236, 0) 100%) 1;
+}
+
+/* Pricing Section Styles */
+.pricing-outer-container {
+  padding-top: 32px;
+  padding-bottom: 32px;
+  background: #F3F3F3;
+  border-radius: 16px;
+  box-shadow: 0px 21px 44px -40px #3F464B52, 0px 26px 30px -23px #272C3012, 0px 14px 40px 0px #272C300D, 0px 0px 0px 1px #272C301A;
+}
+
+.pricing-header-title {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  text-align: left;
+  color: #002131;
+}
+
+.pricing-header-subtitle {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #586A71;
+}
+
+.pricing-grid-container {
+  border-radius: 10px;
+  box-shadow: 0px 2.5px 3px -1px #00000008, 0px 0px 1px 0px #0000006B;
+}
+
+.pricing-card {
+  height: 419px;
+  border-right: 1px solid #00000014;
+}
+
+.pricing-badge {
+  display: inline-flex;
+  align-items: center;
+  min-width: fit-content;
+  height: 27px;
+  border-radius: 100px;
+  gap: 10px;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #002131;
+  white-space: nowrap;
+}
+
+.pricing-badge-regular {
+  justify-content: center;
+  padding: 5px 16px;
+  background: #F3F3F3;
+}
+
+.pricing-badge-popular {
+  justify-content: space-between;
+  padding: 2px 2px 2px 16px;
+  background: radial-gradient(0.72% 64.81% at 51.17% 0%, #6CE2FF 0%, #37D8FF 100%);
+}
+
+.pricing-popular-label {
+  display: inline-block;
+  width: 74px;
+  height: 23px;
+  border-radius: 16px;
+  padding: 3px 13px;
+  gap: 10px;
+  color: #002131;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 130%;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.pricing-content-container {
+  position: absolute;
+  top: 200px;
+  left: 24px;
+  right: 24px;
+}
+
+.pricing-package-title {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #002131;
+}
+
+.pricing-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pricing-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #586A71;
+}
+
+.pricing-feature-bullet {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background-color: #868E91;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.pricing-button-container {
+  position: absolute;
+  bottom: 10px;
+  left: 24px;
+  right: 24px;
+}
+
+.pricing-button {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #FFFFFF;
+  border: 0.8px solid #586A71BA;
+  border-radius: 8px;
+  box-shadow: 0px 2px 3px -2px #0000000D, 0px 2px 3px 0px #00000012;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #586A71;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.pricing-button:hover {
+  background-color: #F9F9FB;
+}
+
+/* Body Text - DM Sans Regular */
+.body-text-dm {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+}
+
+/* Card Title - DM Sans Semibold */
+.card-title-dm {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+
+/* Card Description - DM Sans Medium */
+.card-description-dm {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* Service Description Text */
+.service-description {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* Biz Wizard Card Styles */
+.biz-wizard-card-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #0B1C2E;
+}
+
+.biz-wizard-card-tagline {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #353535;
+}
+
+.biz-wizard-card-price {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 38px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #0D0D0D;
+}
+
+.biz-wizard-card-feature {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #353535;
+}
+
+.biz-wizard-card-button {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #DFDFDF;
+}
+
+/* Case Study Card Styles */
+.case-study-card-type {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 100%;
+  color: #6B6B6B;
+}
+
+.case-study-card-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 120%;
+  color: #002131;
+}
+
+.case-study-card-challenge {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  color: #6B6B6B;
+}
+
+.case-study-card-results {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 130%;
+  color: #002131;
+}
+
+.case-study-card-location {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 100%;
+  color: #6B6B6B;
+}
+
+/* Tool Card Styles */
+.tool-card-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 100%;
+  color: #000000;
+}
+
+.tool-card-description {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #727272;
+}
+
+.tool-card-download {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #727272;
+}
+
+/* Featured Article Card Styles */
+.featured-article-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.2;
+  color: #1f2937;
+}
+
+.featured-article-description {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #4b5563;
+}
+
+.featured-article-date {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #6b7280;
+}
+
+/* Article Card Styles */
+.article-card-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.375;
+  color: #1f2937;
+}
+
+.article-card-description {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4b5563;
+}
+
+.article-card-date {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #6b7280;
+}
+
+/* Contact Page Badge */
+.contact-badge {
+  width: 100px;
+  height: 33px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  opacity: 1;
+}
+
+.contact-badge-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #586A71;
+}
+
+/* FAQ Styles */
+.faq-question {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+
+.faq-answer {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #606060;
+}
+
+.faq-category-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #002131;
+}
+
+.contact-form-label {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  color: #002131;
+}
+

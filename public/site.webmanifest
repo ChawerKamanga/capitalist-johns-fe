@@ -1,0 +1,21 @@
+{
+  "name": "Capitalist Johns",
+  "short_name": "CapJohns",
+  "description": "Design. Fund. Scale. - Business development and funding for Sub-Saharan Africa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#023B55",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
